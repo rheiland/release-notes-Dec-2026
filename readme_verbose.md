@@ -75,7 +75,7 @@
 
 Nine people authored and/or reviewed the 53 PRs merged since release 1.14.2:
 
-**Contributors:** @drbergman, @rheiland, @vincent-noel, @heberlr, @asmelko, @elmbeech, @stivenson, @whahnsr, @mathcancer (with thanks to @rb-arroyo and @emcramer for beta testing)
+**Contributors:** [@drbergman](https://github.com/drbergman), [@rheiland](https://github.com/rheiland), [@vincent-noel](https://github.com/vincent-noel), [@heberlr](https://github.com/heberlr), [@asmelko](https://github.com/asmelko), [@elmbeech](https://github.com/elmbeech), [@stivenson](https://github.com/stivenson), [@whahnsr](https://github.com/whahnsr), [@mathcancer](https://github.com/mathcancer) (with thanks to [@rb-arroyo](https://github.com/rb-arroyo) and [@emcramer](https://github.com/emcramer) for beta testing)
 
 **GitHub Copilot** and **Claude Code** provided assistance with some of the PRs, for both code development and review.
 
