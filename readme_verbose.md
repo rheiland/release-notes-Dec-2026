@@ -1,4 +1,4 @@
-### Major new features and changes in the 1.15.z versions
+### Major new features and changes in the 1.15.0 versions
 #### 1.15.0
 + [PR399](https://github.com/MathCancer/PhysiCell/pull/399), [PR400](https://github.com/MathCancer/PhysiCell/pull/400): resume a simulation from a checkpoint
   + select a MultiCellDS output file (`output0000N.xml`) as the starting point to continue a simulation
@@ -73,10 +73,10 @@
 + [PR434](https://github.com/MathCancer/PhysiCell/pull/434): interactions sample project compares the neighbor's type against `diff_type` (may change its output)
 
 
-Eight people authored the 53 PRs merged into `development` since release 1.14.2:
+Nine people authored and/or reviewed the 53 PRs merged since release 1.14.2:
 
-**GitHub Copilot:** and **Claude Code** provided assistance with some of the PRs, for both code development and review.
+**Contributors:** @drbergman, @rheiland, @vincent-noel, @heberlr, @asmelko, @elmbeech, @stivenson, @whahnsr, @mathcancer (with thanks to @rb-arroyo and @emcramer for beta testing)
 
-```markdown
-**Contributors:** @drbergman, @rheiland, @vincent-noel, @heberlr, @asmelko, @elmbeech, @stivenson, @whahnsr (with thanks to @rb-arroyo and @emcramer for beta testing)
-```
+**GitHub Copilot** and **Claude Code** provided assistance with some of the PRs, for both code development and review.
+
+Note that new XML features may lag being incorporated into PhysiCell Studio.
